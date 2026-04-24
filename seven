@@ -1,0 +1,5 @@
+1. get the credentials, name, password, email
+2. check database of the email existed from credentials
+3. compare password with hashed one using bcryptjs
+4. generate token using jwt
+5. saved token in local storage or cookie
